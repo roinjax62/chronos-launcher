@@ -1,16 +1,13 @@
-[
-  {
-    "id": "saison-hiver",
-    "title": "La zone de Noël est ouverte",
-    "date": "1er décembre 2026",
-    "tag": "Événement",
-    "body": "Le village d'hiver ouvre ses portes : caisses de Noël, boutique gelée et quêtes quotidiennes jusqu'au 7 janvier. Connecte-toi, le launcher rejoint le serveur automatiquement."
-  },
-  {
-    "id": "lancement",
-    "title": "Bienvenue sur le launcher Chronos",
-    "date": "02 décembre 2026",
-    "tag": "Launcher",
-    "body": "Connexion Microsoft pour jouer en premium, ou pseudo hors-ligne. Le launcher installe Java 21 si besoin, met le jeu à jour et te connecte directement à chronosmc.ddns.net."
-  }
-]
+{
+  "posts": [
+    { "id": "saison-hiver", "title": "L'update de Noël débarque sur Chronos MC", "date": "1er décembre 2026", "tag": "Mise à jour", "body": "La toute nouvelle update de Noël vient d'arriver sur le serveur avec une zone hivernale et plein de nouvelle activité ainsi qu'un calendrier de l'avent et des items unique !" }
+  ],
+  "gallery": [
+    {
+      "id": "1",
+      "title": "La guilde SilentKiller",
+      "author": "Babavfv",
+      "image": "https://cdn.discordapp.com/attachments/1548401954470764644/1561827009200398386/Capture_decran_2026-10-19_214214.png?ex=6b111d80&is=6b0fcc00&hm=1e79fa3ad59469f36797592c00b5b5e19d8c7985fc83a66a71aeb4c559d72527&"
+    }
+  ]
+}
