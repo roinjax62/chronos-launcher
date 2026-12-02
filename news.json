@@ -7,16 +7,9 @@
     "body": "Le village d'hiver ouvre ses portes : caisses de Noël, boutique gelée et quêtes quotidiennes jusqu'au 7 janvier. Connecte-toi, le launcher rejoint le serveur automatiquement."
   },
   {
-    "id": "maj-1211",
-    "title": "Chronos est passé en 1.21.1",
-    "date": "18 novembre 2026",
-    "tag": "Mise à jour",
-    "body": "Le serveur tourne désormais en Paper 1.21.1 : nouveaux blocs, nouveaux décors et nouveau pack de textures téléchargé automatiquement à la connexion."
-  },
-  {
     "id": "lancement",
     "title": "Bienvenue sur le launcher Chronos",
-    "date": "10 novembre 2026",
+    "date": "02 décembre 2026",
     "tag": "Launcher",
     "body": "Connexion Microsoft pour jouer en premium, ou pseudo hors-ligne. Le launcher installe Java 21 si besoin, met le jeu à jour et te connecte directement à chronosmc.ddns.net."
   }
