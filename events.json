@@ -1,0 +1,32 @@
+{
+  "events": [
+    {
+      "id": "tournoi-peche",
+      "title": "Tournoi de Pêche",
+      "description": "5 sessions par jour, 10 minutes chacune.",
+      "recurrence": {
+        "freq": "daily",
+        "times": ["10:00", "13:00", "16:00", "19:00", "22:00"],
+        "durationMinutes": 10
+      }
+    },
+    {
+      "id": "course-au-farm",
+      "title": "Course au Farm",
+      "description": "Récompenses : temps de jeu + points de guilde.",
+      "recurrence": {
+        "freq": "daily",
+        "times": ["11:00", "14:00", "17:00", "20:00", "23:00"]
+      }
+    },
+    {
+      "id": "koth-warzone",
+      "title": "KOTH Warzone",
+      "description": "Récompenses : 1 h de vie, 3 pts de guilde et 1 clé WZ+.",
+      "recurrence": {
+        "freq": "daily",
+        "times": ["12:00", "14:00", "16:00", "18:00", "20:00", "22:00"]
+      }
+    }
+  ]
+}
